@@ -1,4 +1,4 @@
-# AI Basketball Games Video Editor
+# csBehavior
 
 ![](https://img.shields.io/static/v1?label=python&message=3.6&color=blue)
 ![](https://img.shields.io/static/v1?label=pytorch&message=1.3&color=<COLOR>)
@@ -25,23 +25,23 @@ It can get shot frame index and cut video frame to merge highlight video.
 │   └── your_output_video_name.mp4   
 ```
 <p float="left">
-  <img src="https://github.com/OwlTing/AI_basketball_games_video_editor/blob/master/pic/introduction.gif" width="267" height="225"/>
-  <img src="https://github.com/OwlTing/AI_basketball_games_video_editor/blob/master/pic/introduction.jpg" width="267" height="225"/>
-  <img src="https://github.com/OwlTing/AI_basketball_games_video_editor/blob/master/pic/gif_highlight.gif" width="267" height="225"/>
+  <img src="https://github.com/OwlTing/csBehavior/blob/master/pic/introduction.gif" width="267" height="225"/>
+  <img src="https://github.com/OwlTing/csBehavior/blob/master/pic/introduction.jpg" width="267" height="225"/>
+  <img src="https://github.com/OwlTing/csBehavior/blob/master/pic/gif_highlight.gif" width="267" height="225"/>
 </p>
 
 # 0. Environments
 
 ## 0.1 Get a copy
 ```sh
-git clone https://github.com/OwlTing/AI_basketball_games_video_editor.git
+git clone https://github.com/OwlTing/csBehavior.git
 ```
 
 ## 0.2 Create virtual environments
 ```sh
 conda create --name py36_env python=3.6
 conda activate py36_env
-cd AI_basketball_games_video_editor
+cd csBehavior
 ```
 
 ## 0.3 Requirements
@@ -133,10 +133,10 @@ python video_editor.py --video_path dataset/basketball_demo.mp4 --output_path re
   standard        show frame_information  
   clean           only cutting video
   ```
-![image](https://github.com/OwlTing/AI_basketball_games_video_editor/blob/master/pic/output_mode_clean.jpg)
-![image](https://github.com/OwlTing/AI_basketball_games_video_editor/blob/master/pic/output_mode_full.jpg)
-![image](https://github.com/OwlTing/AI_basketball_games_video_editor/blob/master/pic/output_mode_basketball.jpg)
-![image](https://github.com/OwlTing/AI_basketball_games_video_editor/blob/master/pic/output_mode_shot.jpg)
+![image](https://github.com/OwlTing/csBehavior/blob/master/pic/output_mode_clean.jpg)
+![image](https://github.com/OwlTing/csBehavior/blob/master/pic/output_mode_full.jpg)
+![image](https://github.com/OwlTing/csBehavior/blob/master/pic/output_mode_basketball.jpg)
+![image](https://github.com/OwlTing/csBehavior/blob/master/pic/output_mode_shot.jpg)
 
 - You can refer the command-line options.
   ```
